@@ -1,69 +1,96 @@
-# SUTAD PONGMANEE
+# Sutad Pongmanee
 
-## Senior Backend Engineer
+### Senior Backend Engineer · Go · Microservices · Distributed Systems
 
-Bangkok, Thailand | (+66) 92-248-9584 | sutad.dev@gmail.com  
-[LinkedIn](https://www.linkedin.com/in/p-sutad) | [GitHub](https://github.com/nutsp)
+[![Go](https://img.shields.io/badge/Go-1F4D78?style=flat-square&logo=go&logoColor=white)](https://go.dev/)
+![Microservices](https://img.shields.io/badge/Microservices-1F4D78?style=flat-square)
+[![AWS](https://img.shields.io/badge/AWS-1F4D78?style=flat-square&logo=amazonwebservices&logoColor=white)](https://aws.amazon.com/)
+[![Kubernetes](https://img.shields.io/badge/Kubernetes-1F4D78?style=flat-square&logo=kubernetes&logoColor=white)](https://kubernetes.io/)
 
-## PROFESSIONAL SUMMARY
+I am a Senior Backend Engineer based in Bangkok, Thailand, with 7+ years of experience building reliable backend systems for payments, digital banking, investment, public health, and emergency response platforms.
 
-Senior Backend Engineer with 7+ years of experience building payment, digital banking, investment, public health, and emergency response platforms. Strong expertise in Go (Golang), microservices, event-driven systems, API design, database performance, and cloud infrastructure across AWS and GCP. Hands-on experience taking backend services from architecture and implementation through deployment readiness, observability, and production support.
+My primary language is Go. I focus on microservices, event-driven systems, API design, database performance, cloud infrastructure, observability, and maintainable production code.
 
-## TECHNICAL SKILLS
+## Core Expertise
 
-- **Languages & Frameworks:** Go (Golang), Echo, Gin, Fiber, Node.js, Express, React
-- **APIs & Architecture:** REST, gRPC, GraphQL, Microservices, Event-Driven Architecture
-- **Data:** PostgreSQL, Microsoft SQL Server, MongoDB, Redis
-- **Messaging & Integration:** Kafka, RabbitMQ, AWS SQS, GCP Pub/Sub, Airflow, IP-PBX, SSE, WebSockets
-- **Cloud:** AWS (EC2, ECS, EKS, S3, Lambda, RDS, SSM, CloudWatch), GCP (GKE, Pub/Sub)
-- **DevOps & Testing:** Kubernetes, Docker, Terraform, Jenkins, Testify, Mockery, Cucumber
+- **Backend:** Go, Echo, Gin, Fiber, Node.js, Express
+- **Architecture & APIs:** Microservices, Event-Driven Architecture, REST, gRPC, GraphQL
+- **Data:** PostgreSQL, SQL Server, MongoDB, Redis
+- **Messaging & Real-Time:** Kafka, RabbitMQ, AWS SQS, Airflow, SSE, WebSockets
+- **Cloud & DevOps:** AWS, GCP, Kubernetes, Docker, Terraform, Jenkins
+- **Testing:** Testify, Mockery, Cucumber
 
-## PROFESSIONAL EXPERIENCE
+## Selected Impact
 
-### Codefin Company | Mar 2023 - Present
+- Built high-volume banking workflows that synchronized more than 200,000 billers per day and supported ATM deposits, withdrawals, card payments, and reconciliation.
+- Revamped the backend structure of an airport payment platform and delivered authentication, profile, and payment-card linking services.
+- Developed APIs, asynchronous consumers, deployment-ready source code, and CloudWatch observability for digital banking services.
+- Delivered nationwide public health and emergency response platforms supporting case intake, assignment, field tracking, quarantine records, and daily health monitoring.
 
-**Senior Software Engineer** | Mar 2023 - Present
+## Selected Backend Projects
 
-- Designed and delivered Go services across payment, digital banking, and investment platforms using microservices and event-driven architecture.
-- Built REST, gRPC, and GraphQL APIs plus asynchronous consumers; supported deployment readiness, cloud observability, database access, and Redis caching.
-- Conducted code reviews, mentored junior engineers, and evaluated technical approaches against product and operational requirements.
+### High-Volume Banking and Biller Platform
 
-### Golang Developer | Vanness Plus | Mar 2022 - Feb 2023
+Built biller synchronization, ATM deposit and withdrawal workflows, card-payment processing, and reconciliation services. The platform processed more than 200,000 biller records per day.
 
-- Delivered Go and MongoDB services for a mobile banking rewards marketplace covering customer-facing and back-office workflows.
-- Built REST APIs, optimized backend performance, and worked in an Agile/Scrum team as part of an on-site banking client engagement.
+`Go` `PostgreSQL` `Redis` `Kafka` `Airflow` `Amazon EKS` `Amazon EC2` `CloudWatch` `Microservices`
 
-### Backend Developer | NECTEC | Apr 2021 - Mar 2022
+### Airport Payment Platform
 
-- Developed backend services for a nationwide emergency medical dispatch and case-tracking platform covering call-center, field operations, and monitoring workflows.
-- Implemented real-time and asynchronous integrations using Go, PostgreSQL, MongoDB, RabbitMQ, IP-PBX, Server-Sent Events (SSE), and WebSockets.
+Revamped the backend project structure and implemented authentication, profile, and payment-card linking services for card and QR payment workflows.
 
-### Junior Backend Developer | Spinsoft Co., Ltd. | Jun 2019 - Mar 2021
+`Go` `Redis` `PostgreSQL` `Google Kubernetes Engine` `Microservices`
 
-- Developed backend services for a large-scale public health platform supporting COVID-19 registration, 14-day symptom monitoring, quarantine records, and daily health reporting.
-- Built scalable services using Go, MongoDB, PostgreSQL, RabbitMQ, and Kubernetes, and delivered web and mobile APIs within Agile/Scrum teams.
+### Messaging-Based Digital Banking Platform
 
-## SELECTED BACKEND PROJECTS
+Contributed to architecture and implementation for account linking, transaction notifications, and statement requests. Built APIs and consumers, prepared deployment-ready source code, and supported production monitoring.
 
-- **Airport Payment Platform:** Revamped the backend project structure and owned authentication, customer profile, and payment-card linking services supporting card and QR payment workflows. Stack: Go, Redis, PostgreSQL, GKE, microservices.
-- **LINE-based Digital Banking Platform:** Designed and implemented APIs and asynchronous consumers for bank-account linking, deposit and withdrawal notifications, and statement requests. Contributed from architecture through deployment preparation and CloudWatch observability. Stack: Go, AWS RDS for PostgreSQL, Redis, SSM, EC2, SQS, Terraform.
-- **High-volume Banking and Biller Platform:** Developed workflows that synchronize more than 200,000 billers per day from ITMX and support ATM deposits and withdrawals, card payments, and reconciliation. Stack: Go, PostgreSQL, Redis, Kafka, Airflow, EKS, EC2, CloudWatch.
-- **Mutual Fund Management Platform:** Implemented customer onboarding services using Go, gRPC, GraphQL, Microsoft SQL Server, Kubernetes, and Red Hat infrastructure.
-- **Investment Micro-application and Operations Dashboard:** Built backend capabilities for mutual fund trading and portfolio management across a customer application and an operations dashboard. Stack: Go, GraphQL, Microsoft SQL Server, Kubernetes, React.
-- **Banking Rewards Marketplace (2022 - 2023):** Developed customer-facing and back-office capabilities for credit-card point redemption, charitable donations, and reconciliation. Built REST APIs and optimized backend performance using Go and MongoDB.
-- **National Emergency Medical Services Platform (2021 - 2022):** Built case intake, assignment, and tracking workflows for emergency call-center and field personnel, plus an operational dashboard for nationwide service monitoring. Stack: Go, PostgreSQL, MongoDB, RabbitMQ, IP-PBX, SSE, WebSockets.
-- **COVID-19 Monitoring Platform (2019 - 2020):** Developed registration and 14-day health-monitoring workflows for at-risk users, including quarantine records and daily symptom data, with an architecture designed for high user volume. Stack: Go, MongoDB, PostgreSQL, RabbitMQ, Kubernetes.
+`Go` `Amazon RDS for PostgreSQL` `Amazon ElastiCache for Redis` `AWS Systems Manager` `Amazon EC2` `Amazon SQS` `Terraform` `CloudWatch`
 
-## EDUCATION
+### Investment Platforms
 
-**Bachelor of Engineering in Computer Engineering** | 2015 - 2018  
-University of Phayao
+Built onboarding, fund trading, portfolio management, and operational dashboard capabilities across customer-facing and back-office systems.
 
-## PROFESSIONAL DEVELOPMENT
+`Go` `gRPC` `GraphQL` `SQL Server` `Kubernetes` `React` `Microservices`
 
-- Mastering Fundamental Golang
-- The Complete Guide to Kubernetes
+### Banking Rewards Marketplace
 
-## LANGUAGES
+Developed customer-facing and back-office workflows for credit-card point redemption, donations, and reconciliation. Improved backend performance and worked in an Agile Scrum team.
 
-Thai | English
+`Go` `MongoDB` `REST APIs`
+
+### Public Health and Emergency Response Platforms
+
+Built nationwide emergency medical case intake, assignment, tracking, field-operation, and monitoring workflows. Also developed a high-volume COVID-19 platform for registration, quarantine records, daily reporting, and 14-day symptom monitoring.
+
+`Go` `PostgreSQL` `MongoDB` `RabbitMQ` `Kubernetes` `IP-PBX` `SSE` `WebSockets`
+
+## Featured Repositories
+
+- [**example-go-template**](https://github.com/nutsp/example-go-template) — Production-oriented Go REST API template demonstrating Clean Architecture, PostgreSQL, RabbitMQ, structured logging, validation, internationalization, and testing.
+- [**mockman**](https://github.com/nutsp/mockman) — Config-driven Go mock API server with YAML response definitions, API versioning, proxy forwarding, Docker support, and automated tests.
+- [**go-toolkit**](https://github.com/nutsp/go-toolkit) — Reusable Go packages for HTTP, gRPC, GraphQL, PostgreSQL, Redis, RabbitMQ, configuration, logging, validation, and concurrency.
+- [**keycloak-iam-service**](https://github.com/nutsp/keycloak-iam-service) — Go IAM service showcasing Keycloak and JWT integration, role-based access control, user synchronization, PostgreSQL, Clean Architecture, and unit testing.
+- [**sentinel-track-bot**](https://github.com/nutsp/sentinel-track-bot) — Discord issue-tracking bot built with Go, slash commands, thread-based workflows, persistent storage, and structured logging.
+
+## Experience
+
+- **Senior Software Engineer**, Codefin Company — Mar 2023–Present
+- **Golang Developer**, Vanness Plus — Mar 2022–Feb 2023
+- **Backend Developer**, NECTEC — Apr 2021–Mar 2022
+- **Junior Backend Developer**, Spinsoft Co., Ltd. — Jun 2019–Mar 2021
+
+## Education
+
+**Bachelor of Engineering in Computer Engineering**  
+University of Phayao · 2015–2018
+
+## Training & Certifications
+
+- Go Fundamentals Training
+- PDPA Roles and Responsibilities Training
+
+## Languages
+
+- Thai — Native
+- English — Basic Proficiency
